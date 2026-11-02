@@ -9,7 +9,7 @@ The Application does not collect directly identifying personal information such 
 The Application uses TelemetryDeck (provider: TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany), a privacy-friendly analytics service, to collect anonymized usage data. The Service Provider uses it only to understand how the game is played and to improve it. The following data is collected:
 
 - an anonymized installation ID: a random identifier created by the Application, hashed before it is sent, so it cannot be linked to you, your device or your Apple Account;
-- game usage events, for example the app was launched, a run or level was started or finished, how far you got, an upgrade was bought, a character, location or achievement was unlocked, or a screen was opened;
+- game usage events, for example the app was launched, a run or level was started or finished, how far you got, an upgrade was bought, a character, location or achievement was unlocked, or a screen was opened, as well as daily summaries of play time and session counts;
 - device model, operating system version, app version and language.
 
 The data is not used for advertising, is not sold and is not combined with data from other apps or websites. Events recorded while the device is offline are kept on the device and sent when a connection is available. For more information about TelemetryDeck, visit [https://telemetrydeck.com/privacy/](https://telemetrydeck.com/privacy/).
@@ -31,6 +31,8 @@ If an Application offers notifications, they are local notifications scheduled o
 If an Application uses Apple's Game Center (for example leaderboards), Game Center is provided and operated by Apple, and your Game Center account, nickname and profile picture are handled by Apple under Apple's privacy policy. Signing in to Game Center is optional; the Application works without it. Scores are submitted directly to Game Center and are visible to other players according to your Game Center settings. The Service Provider does not run its own servers for this and does not receive your Game Center identity.
 
 To show leaderboards, the Application loads the nicknames, profile pictures and scores of other players from Game Center and keeps them only on your device, for display (profile pictures are cached for up to 7 days). The Application asks for access to your Game Center friends list only when you choose to view friends; if you deny it, friends' pictures stored on the device are deleted. The anonymous analytics may record whether you are signed in to Game Center and which leaderboard was opened, but never your Game Center identity, nickname or scores of other players.
+
+To keep weekly leaderboards in step with Game Center's schedule, the Application may send a minimal request to an Apple web server (www.apple.com or www.icloud.com) solely to read the server's current time from the response. No data about you or your device is sent with it, and nothing from the response is stored beyond the time difference.
 
 **Does the Application collect precise real time location information of the device?**
 

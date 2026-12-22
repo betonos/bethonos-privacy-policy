@@ -26,7 +26,7 @@ The Application does not collect directly identifying personal information such 
 
 The Application uses TelemetryDeck (provider: TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany), a privacy-friendly analytics service, to collect anonymized usage data. The Service Provider uses it only to understand how the Application is used and to improve it. The following data is collected:
 
-- an anonymized identifier: iOS gives the Application an identifier that is the same for all apps of one publisher on a device. The Application turns it into a hash that is different from the one in other BETHONOS apps, and sends only this hash. TelemetryDeck hashes it once more. It is not linked to your name or your Apple Account;
+- an anonymized installation ID: a random identifier that the Application creates when it is first started and keeps on your device. Only its hash is sent, and TelemetryDeck hashes it once more. It is not linked to your name, your Apple Account or other BETHONOS apps, and it is removed when you delete the Application;
 - what happens to a photo: that it was opened, could not be opened, was closed before it was ready (and at which step), or was exported; whether it came from Photos, from Files or was the sample photo; how long processing took, the size in megapixels, the kind of object (for example galaxy or emission nebula, never its name), the colours chosen automatically and, if something fails, an error code;
 - the settings of an exported photo: the filter, the positions of the sliders, the kind of crop, whether the settings were opened, the file format, and whether the photo was saved or shared;
 - your star rating, if you give one, together with these settings;

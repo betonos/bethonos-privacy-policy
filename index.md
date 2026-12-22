@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-This privacy policy applies to all apps and games for mobile devices published by BETHONOS Wojciech Borczyk (hereby referred to as "Service Provider") on the App Store, including Pixel Miner: Idle Dig Clicker (formerly Dig Too Deep) and Horde Survivors: Bullet Hell (each hereby referred to as "Application"). The Applications are provided as a Free service and are intended for use "AS IS".
+This privacy policy applies to all apps and games for mobile devices published by BETHONOS Wojciech Borczyk (hereby referred to as "Service Provider") on the App Store, including Pixel Miner: Idle Dig Clicker (formerly Dig Too Deep) and Horde Survivors: Bullet Hell (each hereby referred to as "Application"). The photo editing app Sky has its own [privacy policy](https://betonos.github.io/bethonos-privacy-policy/sky/), which applies instead of this one. The Applications are provided as a Free service and are intended for use "AS IS".
 
 **What information does the Application obtain and how is it used?**
 
@@ -8,7 +8,7 @@ The Application does not collect directly identifying personal information such 
 
 The Application uses TelemetryDeck (provider: TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany), a privacy-friendly analytics service, to collect anonymized usage data. The Service Provider uses it only to understand how the game is played and to improve it. The following data is collected:
 
-- an anonymized installation ID: a random identifier created by the Application, hashed before it is sent, so it cannot be linked to you, your device or your Apple Account;
+- an anonymized installation ID: a random identifier created by the Application or, in Pixel Miner, an identifier that iOS provides, which is the same for all apps of one publisher on a device. It is hashed before it is sent and is not linked to your name or your Apple Account;
 - game usage events, for example the app was launched, a run or level was started or finished, how far you got, an upgrade was bought, a character, location or achievement was unlocked, or a screen was opened, as well as daily summaries of play time and session counts;
 - device model, operating system version, app version and language.
 
@@ -58,7 +58,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time, for example when a new Application is released or an Application adds features that handle data differently. The Service Provider will publish any changes on this page before such a version is released. You are advised to consult this Privacy Policy regularly for any changes.
 
-This privacy policy is effective as of 2026-10-30.
+This privacy policy is effective as of 2026-12-22.
 
 **Your Consent**
 
